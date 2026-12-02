@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Masar | مسار</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div class="gridbg" aria-hidden="true"></div>
+
+<div id="loader" role="status">
+  <div class="ld">
+    <div class="ld-name" data-i18n="brand"></div>
+    <div class="ld-track"><div class="rail"></div><div class="ld-train" id="ldTrain"></div></div>
+    <div class="ld-bar"><i id="ldBar"></i></div>
+    <div class="ld-text"><span data-i18n="loading"></span><span id="ldPct">0%</span></div>
+  </div>
+</div>
+
+<div id="wipe" aria-hidden="true"><div class="veil"></div><div class="band"><div class="rail"></div><div class="wtrain" id="wTrain"></div></div></div>
+
+<div class="app">
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#home">
+        <span class="logo" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 11h14M9 21l2-4M15 21l-2-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></svg></span>
+        <span data-i18n="brand"></span>
+      </a>
+      <div class="ctl">
+        <button id="langBtn" class="btn" type="button"></button>
+        <button id="themeBtn" class="btn icon" type="button" data-i18n-aria="theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 3v18" /><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+      </div>
+    </div>
+    <nav class="wrap nav" id="nav" data-i18n-aria="menu">
+      <a href="#home" data-page="home" data-i18n="nav_home"></a>
+      <a href="#materials" data-page="materials" data-i18n="nav_materials"></a>
+      <a href="#videos" data-page="videos" data-i18n="nav_videos"></a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1" class="wrap">
+    <section class="page" id="p-home">
+      <div class="hero">
+        <span class="kicker" data-i18n="hero_kicker"></span>
+        <h1 data-i18n="hero_title"></h1>
+        <p class="lead" data-i18n="hero_sub"></p>
+        <div class="cta">
+          <a class="btn solid" href="#materials" data-i18n="cta_materials"></a>
+          <a class="btn" href="#videos" data-i18n="cta_videos"></a>
+        </div>
+        <div class="stats" id="stats"></div>
+      </div>
+      <div class="sec">
+        <div class="sechead"><div><h2 data-i18n="stations_title"></h2><p data-i18n="stations_sub"></p></div></div>
+        <ul class="stations" id="stations"></ul>
+      </div>
+      <div class="sec">
+        <div class="sechead"><h2 data-i18n="latest_title"></h2><a class="link" href="#materials" data-i18n="all_materials"></a></div>
+        <ul class="rows" id="latestRows"></ul>
+      </div>
+    </section>
+
+    <section class="page" id="p-materials" hidden>
+      <div class="sechead"><div><span class="kicker" data-i18n="nav_materials"></span><h2 data-i18n="mat_title"></h2></div></div>
+      <div class="tools" style="margin-top:18px">
+        <input id="q" class="search" type="search" data-i18n-ph="search_ph" autocomplete="off">
+        <div class="filters">
+          <div class="chips" id="matChips"></div>
+          <select id="typeSel" class="search" data-i18n-aria="type_filter"></select>
+        </div>
+        <p class="count" id="matCount" aria-live="polite"></p>
+      </div>
+      <ul class="rows" id="matRows" style="margin-top:12px"></ul>
+    </section>
+
+    <section class="page" id="p-videos" hidden>
+      <div class="sechead"><div><span class="kicker" data-i18n="nav_videos"></span><h2 data-i18n="vid_title"></h2></div></div>
+      <div class="tools" style="margin-top:18px">
+        <div class="chips" id="vidChips"></div>
+        <p class="count" id="vidCount" aria-live="polite"></p>
+      </div>
+      <ul class="vgrid" id="vidGrid" style="margin-top:12px"></ul>
+    </section>
+  </main>
+
+  <footer><div class="wrap"><span data-i18n="foot_a"></span><span data-i18n="foot_b"></span></div></footer>
+</div>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
