@@ -20,7 +20,7 @@ var DATA={
   videos:[
     {subj:'drawing',dur:'18:42',url:'https://drive.google.com/file/d/1n1GZxKgaM4tK7aQ7l19e-t79oQpIGErJ/view?usp=drive_link',title:{ar:'شرح المساقط الثلاثة خطوة بخطوة',en:'Orthographic Projections Step by Step'}},
     {subj:'math',dur:'22:48',url:'',title:{ar:'حل مسائل المعادلات',en:'Solving Equation Problems'}},
-    {subj:'electrical',dur:'24:10',url:'',title:{ar:'بناء دائرة كهربية بسيطة',en:'Building a Simple Circuit'}},
+    {subj:'electrical',dur:'24:10',url:'https://drive.google.com/file/d/1Ynad2ozP3aMnfUrsLYZHtpj9Mk7yLyRg/view?usp=drive_link',title:{ar:'بناء دائرة كهربية بسيطة',en:'Building a Simple Circuit'}},
     {subj:'it',dur:'15:20',url:'',title:{ar:'مكونات الحاسب الأساسية',en:'Core Computer Components'}}
   ]
 };
