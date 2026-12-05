@@ -10,7 +10,7 @@ var DATA={
     {id:'english',ar:'إنجليزي',en:'English',hue:330}
   ],
   materials:[
-    {subj:'drawing',type:'pdf',week:1,size:'2.4 MB',date:'2026-11-28',url:'',title:{ar:'أساسيات الرسم الهندسي وأدواته',en:'Engineering Drawing Basics and Tools'}},
+    {subj:'drawing',type:'pdf',week:1,size:'2.4 MB',date:'2026-11-28',url:'https://drive.google.com/file/d/1509OL7KU8de08DbBgxiel5PDkxSzyAFG/view?usp=drive_link',title:{ar:'أساسيات الرسم الهندسي وأدواته',en:'Engineering Drawing Basics and Tools'}},
     {subj:'math',type:'pdf',week:1,size:'2.8 MB',date:'2026-11-26',url:'',title:{ar:'المعادلات والدوال',en:'Equations and Functions'}},
     {subj:'workshops',type:'ppt',week:1,size:'5.1 MB',date:'2026-11-24',url:'',title:{ar:'قواعد السلامة المهنية في الورش',en:'Workshop Safety Rules'}},
     {subj:'electrical',type:'pdf',week:2,size:'3.2 MB',date:'2026-11-22',url:'',title:{ar:'قانون أوم والدوائر الكهربية',en:"Ohm's Law and Electric Circuits"}},
